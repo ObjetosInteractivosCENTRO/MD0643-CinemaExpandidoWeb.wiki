@@ -37,3 +37,14 @@ clone https://github.com/ObjetosInteractivosCENTRO/MD0643-CinemaExpandidoWeb
 ```
 cd MY_CUSTOM_PATH/documentos/developer/p5/sketches/CENTRO/CinemaExpandido
 ```
+
+2. Recuerda los pasos que siempre debemos seguir:
+    - Traer todo los nuevoa cambios del servidor.
+```
+git pull origin master
+```
+2) git add -A
+3) git commit -m “un comentario”
+4a) git push origin master
+4b) git push --force
+
