@@ -6,6 +6,7 @@
   - [Ingresar al repositorio *Github* y subir tu primer trabajo](https://github.com/ObjetosInteractivosCENTRO/MD0643-CinemaExpandidoWeb/wiki/Tarea-1) (Deadline: **20 Febrero 2018**)
 
 ## Trabajos Parciales
+* Aún no tenemos : (
 
 ## Trabajo Final
 * Cine Expandido WEB (Deadline: **¿?**)
