@@ -38,13 +38,28 @@ clone https://github.com/ObjetosInteractivosCENTRO/MD0643-CinemaExpandidoWeb
 cd MY_CUSTOM_PATH/documentos/developer/p5/sketches/CENTRO/CinemaExpandido
 ```
 
-2. Recuerda los pasos que siempre debemos seguir:
-    - Traer todo los nuevoa cambios del servidor.
+2. Trae todo los nuevos cambios del servidor.
 ```
 git pull origin master
 ```
-2) git add -A
-3) git commit -m “un comentario”
-4a) git push origin master
-4b) git push --force
+
+3. Agrega los nuevos archivos que hayas generado.
+```
+git add -A
+```
+
+4. Prepara los archivos con un comentario descriptivo de lo que has hecho.
+```
+git commit -m “un comentario”
+```
+
+5a. Sube tu trabajo al servidor.
+```
+git push origin master
+```
+
+5b. ¿Hubo algún error? Intenta:
+```
+git push --force
+```
 
