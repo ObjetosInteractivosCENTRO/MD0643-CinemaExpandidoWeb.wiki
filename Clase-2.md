@@ -7,6 +7,7 @@ Primero recordemos los formatos que existen:
 
 - [Formatos](https://drive.google.com/file/d/1LIqLd-cQsEXzZxS6n-UrWRtX7j46sKUr/view?usp=sharing)
 - [Death on the walls at the Waterloo Panorama](https://katemacdonald.net/2015/06/17/death-on-the-walls-at-the-waterloo-panorama/)
+- Busquen los inventos que hizo Abel Gance para su película. [ABEL GANCE ET SON NAPOLÉON](http://www.festival-cannes.com/es/peliculas/abel-gance-et-son-napoleon)
 
 
 
