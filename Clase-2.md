@@ -19,6 +19,9 @@ Chequen los sigientes ejemplos:
 - [Clouds Over Cuba](http://cloudsovercuba.com)
 - [Collapsus](http://www.collapsus.com/)
 
+### La tecnología y matemáticas para simular nuestra realidad:
+- [LA HISTORIA DE LOS ESTUDIOS PIXAR](https://vimeo.com/58794418)
+
 ### Directores que debemos checar:
 
 - *Serious Games*, de [Harun Farocki](https://www.youtube.com/watch?v=tERIscWmpSo)
