@@ -25,7 +25,15 @@ clone https://github.com/ObjetosInteractivosCENTRO/MD0643-CinemaExpandidoWeb
 
 5. Notarás que se ha creado una carpeta de nombre *MD0643-CinemaExpandidoWeb*. Navega dentro de esta nueva carpeta desde la **Terminal**
 
-6. Dentro de la carpeta **grupo** crea una con tu nombre. Por ejemplo, si te llamas Adrián Santuario Hernández, crea la carpeta **/adrian_santuario_hernandez**
+```
+cd MY_CUSTOM_PATH/documentos/developer/p5/sketches/CENTRO/CinemaExpandido/MD0643-CinemaExpandidoWeb/
+```
+
+6. Dentro encontrarás la carpeta **grupo**. Crea una con tu nombre. Por ejemplo, si te llamas Adrián Santuario Hernández deberás crear la carpeta *adrian_santuario_hernandez*.
+
+```
+MY_CUSTOM_PATH/.../CinemaExpandido/MD0643-CinemaExpandidoWeb/grupo/adrian_santuario_hernandez
+```
 
 7. Dentro de esta carpeta será donde alojes todos tus trabajos.
 
