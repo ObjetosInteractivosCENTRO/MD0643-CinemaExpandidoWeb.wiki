@@ -21,6 +21,8 @@ Chequen los sigientes ejemplos:
 
 ### La tecnología y matemáticas para simular nuestra realidad:
 - [LA HISTORIA DE LOS ESTUDIOS PIXAR](https://vimeo.com/58794418)
+- [Pixar: The math behind the movies - Tony DeRose](https://www.youtube.com/watch?v=_IZMVMf4NQ0)
+- [Milky Way and Andromeda Galaxies Collision Simulated](https://www.youtube.com/watch?v=4disyKG7XtU)
 
 ### Directores que debemos checar:
 
