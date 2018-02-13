@@ -64,12 +64,12 @@ git add -A
 git commit -m “un comentario”
 ```
 
-5.1. Sube tu trabajo al servidor.
+5. Sube tu trabajo al servidor.
 ```
 git push origin master
 ```
 
-5.2 ¿Hubo algún error? Intenta:
+6. ¿Hubo algún error? Intenta:
 ```
 git push --force
 ```
