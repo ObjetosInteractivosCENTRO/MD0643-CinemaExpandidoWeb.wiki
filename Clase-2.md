@@ -52,7 +52,7 @@ Aesthetics and Collective Play](https://drive.google.com/file/d/1QMXCfKNJN5PsYuv
 - Movimiento
 - Ángulo
 
-### Recuerda la estructura narrativa
+### Recuerden la estructura narrativa:
 - Introducción
 - Desarrollo
 - Desenlace
