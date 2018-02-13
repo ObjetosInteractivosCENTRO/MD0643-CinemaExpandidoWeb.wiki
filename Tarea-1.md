@@ -39,7 +39,7 @@ MY_CUSTOM_PATH/.../CinemaExpandido/MD0643-CinemaExpandidoWeb/grupo/adrian_santua
 
 ### Acompleta el ejercicio visto en clase con lo siguiente:
 
-1. Utiliza pa posición del mouse para modificar el tamaño del 'grano' en el video.
+1. Utiliza la posición del mouse para modificar el tamaño del *grano* en el video.
 
 ### Sube tu primer trabajo
 
