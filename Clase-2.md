@@ -47,6 +47,9 @@ Chequen los sigientes ejemplos:
 - ['This Is Not a Game': Immersive
 Aesthetics and Collective Play](https://drive.google.com/file/d/1QMXCfKNJN5PsYuvJZv62zY36ZTejQIN3/view?usp=sharing)
 
+### ¡A jugar!:
+- [JFK RELOADED](https://archive.org/details/JFKReloaded)
+
 ### Mira los videos que hemos puesto y trata de identificar los siguiente en cada uno:
 - Tamaño
 - Movimiento
