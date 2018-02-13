@@ -27,7 +27,7 @@ Chequen los sigientes ejemplos:
 
 - ¿Encuentran alguna diferencia entre un videojuego? [Detención del Chapo](https://www.youtube.com/watch?v=466ALazv6w0)
 
-Revisen los textos:
+### Revisen los textos:
 - ['This Is Not a Game': Immersive
 Aesthetics and Collective Play](https://drive.google.com/file/d/1QMXCfKNJN5PsYuvJZv62zY36ZTejQIN3/view?usp=sharing)
 
