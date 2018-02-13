@@ -55,11 +55,11 @@ Aesthetics and Collective Play](https://drive.google.com/file/d/1QMXCfKNJN5PsYuv
 - Movimiento
 - Ángulo
 
-### Recuerden la estructura narrativa:
+### [Recuerden la estructura narrativa](https://www.escuela-tai.com/blog/guion-sin-acento-guion-cinematografico-iii-la-estructura/):
 - Introducción
 - Desarrollo
 - Desenlace
-[esquema estructura narrativa clásica](https://k60.kn3.net/taringa/1/A/9/8/4/3/)
+
 
 
 ### Pixel Array
@@ -68,4 +68,3 @@ Aquí esta lo que yo llamo el *CANVAS*. (CANVAS, Imagen, Video o cualquier cosa 
 
 
 Esencialmente es un grid de pixeles.
-
