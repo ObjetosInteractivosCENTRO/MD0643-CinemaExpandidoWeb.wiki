@@ -34,7 +34,7 @@ Chequen los sigientes ejemplos:
 - *Serious Games*, de [Harun Farocki](https://www.youtube.com/watch?v=tERIscWmpSo)
 - *Parallel I*, de [Harun Farocki](https://www.youtube.com/watch?v=Yzc3OPc8gUM)
 - *Parallel II*, de [Harun Farocki](https://www.youtube.com/watch?v=FfzMYGmLA8Q)
-- *Redacted*, de [Brian de Palma](https://www.youtube.com/watch?v=J9pASqOR6Ag)
+- *Redacted*, de [Brian de Palma](https://www.youtube.com/watch?v=J9pASqOR6Ag) **¡Vean la película!**
 
 - ¿Encuentran alguna diferencia entre un videojuego? [Detención del Chapo](https://www.youtube.com/watch?v=466ALazv6w0)
 
