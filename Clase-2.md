@@ -31,6 +31,10 @@ Chequen los sigientes ejemplos:
 
 - ¿Encuentran alguna diferencia entre un videojuego? [Detención del Chapo](https://www.youtube.com/watch?v=466ALazv6w0)
 
+### Lo más bello en el cine, es filmar el viento:
+- [American Beauty](https://www.youtube.com/watch?v=wyz5VWDlSHo)
+
+
 ### Revisen los textos:
 - ['This Is Not a Game': Immersive
 Aesthetics and Collective Play](https://drive.google.com/file/d/1QMXCfKNJN5PsYuvJZv62zY36ZTejQIN3/view?usp=sharing)
