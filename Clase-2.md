@@ -10,8 +10,18 @@ Primero recordemos los formatos que existen:
 - Busquen los inventos que hizo Abel Gance para su película. [ABEL GANCE ET SON NAPOLÉON](http://www.festival-cannes.com/es/peliculas/abel-gance-et-son-napoleon)
 - [Formatos de compresión](https://drive.google.com/file/d/1tTPqyG9p4xDGsJIo1Xk4czYXBYxgd1w9/view?usp=sharing)
 
+### Sigan las instrucciones que se detallan acá:
+- [Instrucciones para poder ver la historia del cine: Una odisea](https://drive.google.com/open?id=1ooiJCKaeAkJaRrrwTizA9S-ZL31M737X)
 
 
+### Documentales Interactivos WEB
+Chequen los sigientes ejemplos:
+- [Clouds Over Cuba](http://cloudsovercuba.com)
+- [Collapsus](http://www.collapsus.com/)
+
+### Directores que debemos checar:
+
+- Harun Farocki
 
 Revisen los textos:
 - ['This Is Not a Game': Immersive
