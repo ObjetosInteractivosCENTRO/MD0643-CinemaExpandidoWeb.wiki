@@ -21,7 +21,7 @@ Chequen los sigientes ejemplos:
 
 ### WEB Interactiva de Investigación
 Chequen los sigientes ejemplos:
-- [Forensic Architecture](http://www.forensic-architecture.com)
+- [Forensic Architecture](http://www.forensic-architecture.org/)
 
 
 ### La tecnología y matemáticas para simular nuestra realidad:
