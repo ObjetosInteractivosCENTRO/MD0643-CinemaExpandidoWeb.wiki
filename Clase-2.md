@@ -5,7 +5,7 @@
 
 Primero recordemos los formatos que existen:
 
-![Formatos](https://drive.google.com/file/d/1LIqLd-cQsEXzZxS6n-UrWRtX7j46sKUr/view?usp=sharing)
+[Formatos](https://drive.google.com/file/d/1LIqLd-cQsEXzZxS6n-UrWRtX7j46sKUr/view?usp=sharing)
 
 
 Revisen los textos:
