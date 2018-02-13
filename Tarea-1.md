@@ -43,7 +43,7 @@ MY_CUSTOM_PATH/.../CinemaExpandido/MD0643-CinemaExpandidoWeb/grupo/adrian_santua
 1. Una vez que tengas listo tu trabajo del día navega a la carpeta principal del repositorio desde la **Terminal**
 
 ```
-cd MY_CUSTOM_PATH/documentos/developer/p5/sketches/CENTRO/CinemaExpandido
+cd MY_CUSTOM_PATH/documentos/developer/p5/sketches/CENTRO/CinemaExpandido/MD0643-CinemaExpandidoWeb/
 ```
 
 2. Trae todo los nuevos cambios del servidor.
