@@ -59,7 +59,7 @@ Aesthetics and Collective Play](https://drive.google.com/file/d/1QMXCfKNJN5PsYuv
 - Introducción
 - Desarrollo
 - Desenlace
-
+[esquema estructura narrativa clásica](https://k60.kn3.net/taringa/1/A/9/8/4/3/)
 
 
 ### Pixel Array
