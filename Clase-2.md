@@ -1,6 +1,16 @@
 ## Clase 2
 13 de Febrero de 2018.
 
+### Videojuegos, documentales y cómo resucitar a los muertos con 0 y 1's
+
+Tipos de plano:
+
+- Tamaño
+- Movimiento
+- 
+
+
+
 
 ### Pixel Array
 
