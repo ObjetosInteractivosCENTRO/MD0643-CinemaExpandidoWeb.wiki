@@ -17,7 +17,12 @@ Primero recordemos los formatos que existen:
 ### Documentales Interactivos WEB
 Chequen los sigientes ejemplos:
 - [Clouds Over Cuba](http://cloudsovercuba.com)
-- [Collapsus](http://www.collapsus.com/)
+- [Collapsus](http://www.collapsus.com/experience.php)
+
+### WEB Interactiva de Investigación
+Chequen los sigientes ejemplos:
+- [Forensic Architecture](http://www.forensic-architecture.com)
+
 
 ### La tecnología y matemáticas para simular nuestra realidad:
 - [LA HISTORIA DE LOS ESTUDIOS PIXAR](https://vimeo.com/58794418)
@@ -46,6 +51,11 @@ Aesthetics and Collective Play](https://drive.google.com/file/d/1QMXCfKNJN5PsYuv
 - Tamaño
 - Movimiento
 - Ángulo
+
+### Recuerda la estructura narrativa
+- Introducción
+- Desarrollo
+- Desenlace
 
 
 
