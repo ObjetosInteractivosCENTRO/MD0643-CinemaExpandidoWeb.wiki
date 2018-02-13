@@ -21,7 +21,7 @@ Chequen los sigientes ejemplos:
 
 ### Directores que debemos checar:
 
-- Harun Farocki
+- [Harun Farocki](https://www.youtube.com/watch?v=tERIscWmpSo)
 
 Revisen los textos:
 - ['This Is Not a Game': Immersive
