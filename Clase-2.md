@@ -22,7 +22,7 @@ Chequen los sigientes ejemplos:
 ### Directores que debemos checar:
 
 - [Harun Farocki](https://www.youtube.com/watch?v=tERIscWmpSo)
-- Redacted [Brian de Palma](https://www.youtube.com/watch?v=J9pASqOR6Ag)
+- *Redacted*, de [Brian de Palma](https://www.youtube.com/watch?v=J9pASqOR6Ag)
 
 Revisen los textos:
 - ['This Is Not a Game': Immersive
