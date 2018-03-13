@@ -20,7 +20,7 @@ cd MY_CUSTOM_PATH/documentos/developer/p5/sketches/CENTRO/CinemaExpandido
 4. Clona el repositorio dentro de esa carpeta:
 
 ```
-clone https://github.com/ObjetosInteractivosCENTRO/MD0643-CinemaExpandidoWeb
+git clone https://github.com/ObjetosInteractivosCENTRO/MD0643-CinemaExpandidoWeb
 ```
 
 5. Notarás que se ha creado una carpeta de nombre *MD0643-CinemaExpandidoWeb*. Navega dentro de esta nueva carpeta desde la **Terminal**
