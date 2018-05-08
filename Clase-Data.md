@@ -31,14 +31,14 @@ En otras palabras, cómo extraerles datos, interrogarlas.
 ```
 var api = "http://api.themoviedb.org/3/search/person?";
 var actorValue = "tom hanks";
-var apiKey = "api_key=MI_KEY";
+var apiKey = "api_key=MY_KEY";
 var url = api + apiKey + "&query=" + actorValue;
 ```
 *Buscar datos de una película:*
 ```
 var api = "https://api.themoviedb.org/3/search/movie?";
 var movieValue = "club de la pelea";
-var apiKey = "api_key=MI_KEY"
+var apiKey = "api_key=MY_KEY"
 var url = api + apiKey + "&query=" + movieValue;
 ```
 *Descargar una imagen del API:*
