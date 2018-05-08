@@ -2,6 +2,12 @@
 ## Trabajando con datos
 8 de Mayo de 2018.
 
+Hoy vamos a entrevistar a las computadoras:
+
+[Aphaville - Interview Scene](https://www.youtube.com/watch?v=89Dl9E1osfs)
+
+En otras palabras, cómo extraerles datos, interrogarlas.
+
 *Ejemplos:*
 
 [Wind Map](http://hint.fm/wind/)
