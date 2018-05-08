@@ -1,6 +1,7 @@
 ## Apuntes de clase
 * [Clase 2](https://github.com/ObjetosInteractivosCENTRO/MD0643-CinemaExpandidoWeb/wiki/Clase-2)
 * [Clase 3](https://github.com/ObjetosInteractivosCENTRO/MD0643-CinemaExpandidoWeb/wiki/Clase-3)
+* [Clase Data](https://github.com/ObjetosInteractivosCENTRO/MD0643-CinemaExpandidoWeb/wiki/Clase-Data)
 
 ## Tareas
 * Tarea 1 
