@@ -2,6 +2,10 @@
 * [Clase 2](https://github.com/ObjetosInteractivosCENTRO/MD0643-CinemaExpandidoWeb/wiki/Clase-2)
 * [Clase 3](https://github.com/ObjetosInteractivosCENTRO/MD0643-CinemaExpandidoWeb/wiki/Clase-3)
 * [Clase Data](https://github.com/ObjetosInteractivosCENTRO/MD0643-CinemaExpandidoWeb/wiki/Clase-Data)
+* [Clase Three.js](https://github.com/ObjetosInteractivosCENTRO/MD0643-CinemaExpandidoWeb/wiki/Clase-Three.js)
+
+
+
 
 ## Tareas
 * Tarea 1 
